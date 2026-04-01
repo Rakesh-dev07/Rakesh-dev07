@@ -2,7 +2,14 @@
 
 <!-- ![Profile views](https://komarev.com/ghpvc/?username=Rakesh-dev07&label=Profile%20views&color=0e75b6&style=flat) -->
 # 👋 Hi, I'm Rakesh
-🎓 BSc in Computer Science | 💻 Aspiring Web Developer<br>🌱 Currently learning full-stack development (MERN) via freeCodeCamp<br>📌 Passionate about building responsive websites & solving real-world problems<br>📚 Always curious, always coding.
+I'm a software developer with a strong interest in building scalable and maintainable systems.
+
+I enjoy working with modern technologies, designing efficient architectures, and solving real-world problems through code.
+
+- Focus: performance, clean architecture, and usability  
+- Interests: full-stack development, APIs, and system design  
+- Mindset: continuous learning and improvement
+- Always curious, always coding.
 
   <a href="https://www.linkedin.com/in/contact-rakesh-yadav"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" /><a>
   <a href="https://www.instagram.com/rakesh_yadav__70"><img src="https://skillicons.dev/icons?i=instagram&theme=dark" /><a>
@@ -12,9 +19,9 @@
 #  Tech Stack:
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,nextjs,tailwind,mysql,mongodb&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,tailwind,postman&theme=dark" />
   <br />
-  <img src="https://skillicons.dev/icons?i=javascript,java,python,github,postman,git&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,github&theme=dark" />
 </p>
 
 
