@@ -21,7 +21,7 @@ I enjoy working with modern technologies, designing efficient architectures, and
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,tailwind,postman&theme=dark" />
   <br />
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,github&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,wordpress,github&theme=dark" />
 </p>
 
 
